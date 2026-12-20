@@ -1,2 +1,26 @@
-# fieldwork-resume-template
-A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in public policy and rural management.
+# Fieldwork Resume Template
+
+[Use this template on Transform Resume](https://www.transformresume.com/templates/fieldwork-resume-template?ref=github)
+
+![Fieldwork Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a290ce-6da2-722c-b99f-f7ef7fe955e7/1797747794923.webp)
+
+[Download the sample PDF](fieldwork-resume-template.pdf)
+
+## About this template
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in public policy and rural management. Section titles hang in a left column like an annual report, beside education with CAT percentile and CGPA, internships, a fieldwork section with district, duration and outcome, live projects and positions of responsibility. A book serif in warm black with one muted terracotta accent, and the header closes up neatly when the photo is hidden.
+
+## What is Transform Resume
+
+A free resume builder with templates and an AI assistant.
+- Click any line on the page and type. The layout stays put.
+- Your PDF looks exactly like the page you see.
+- Chat with the AI to change your resume for you.
+- Set colors, fonts and spacing until it looks like you.
+- Free to start, no card required.
+
+## How to make a resume with this template
+
+1. Open [Transform Resume](https://www.transformresume.com/?ref=github).
+2. Pick Fieldwork Resume Template in the template gallery.
+3. Add your own details in the editor. Export the PDF.
