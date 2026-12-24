@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in public policy and rural management. Section titles hang in a left column like an annual report, beside education with CAT percentile and CGPA, internships, a fieldwork section with district, duration and outcome, live projects and positions of responsibility. A book serif in warm black with one muted terracotta accent, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in public policy and rural management.
+
+## Keywords
+
+Fieldwork resume template, Fieldwork resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
